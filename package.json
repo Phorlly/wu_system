@@ -4,7 +4,18 @@
     "type": "module",
     "scripts": {
         "build": "vite build",
-        "dev": "vite"
+        "dev": "vite",
+        "model": "php artisan make:model",
+        "migration": "php artisan make:migration",
+        "controller": "php artisan make:controller",
+        "serve": "php artisan serve",
+        "migrate": "php artisan migrate",
+        "release": "php artisan migrate:fresh",
+        "seed": "php artisan db:seed",
+        "fresh": "php artisan migrate:fresh --seed",
+        "resource": "php artisan make:resource",
+        "request": "php artisan make:request",
+        "factory": "php artisan make:factory"
     },
     "devDependencies": {
         "@tailwindcss/forms": "^0.5.2",
